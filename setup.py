@@ -10,7 +10,6 @@ with open('requirements.txt') as f:
 
 setup(
     name='kerchunk-geoh5',
-    use_scm_version=False,
     version='0.1.0',
     install_requires=requirements,
 )

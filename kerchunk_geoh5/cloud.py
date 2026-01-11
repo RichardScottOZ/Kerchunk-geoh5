@@ -101,7 +101,7 @@ class CloudAccessor:
         
         return self._s3
     
-    def get_storage_options(self) -> Dict[str, any]:
+    def get_storage_options(self) -> Dict[str, Any]:
         """
         Get fsspec storage options for file access.
         
@@ -124,7 +124,7 @@ class CloudAccessor:
             "default_cache_type": "first"
         }
     
-    def get_remote_options(self) -> Dict[str, any]:
+    def get_remote_options(self) -> Dict[str, Any]:
         """
         Get remote options for kerchunk reference mapper.
         
