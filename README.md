@@ -208,13 +208,19 @@ This library builds on:
 - [fsspec](https://github.com/fsspec/filesystem_spec) - Unified filesystem interface
 - [zarr](https://github.com/zarr-developers/zarr-python) - Chunked array storage
 
+## Documentation
+
+- [Installation Guide](INSTALL.md) - Detailed installation instructions
+- [Contributing Guidelines](CONTRIBUTING.md) - How to contribute to the project
+- [Changelog](CHANGELOG.md) - Version history and changes
+
 ## Contributing
 
-Contributions are welcome! Please feel free to submit issues or pull requests.
+Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) before submitting issues or pull requests.
 
 ## License
 
-MIT License - See LICENSE file for details
+MIT License - See [LICENSE](LICENSE) file for details
 
 ## Related Projects
 
