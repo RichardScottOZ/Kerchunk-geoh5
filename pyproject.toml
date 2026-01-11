@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kerchunk-geoh5"
+version = "0.1.0"
+description = "A robust and generalizable library for reading geoh5 files with kerchunk"
+readme = "README.md"
+authors = [
+    {name = "Richard Scott", email = "richard@example.com"}
+]
+license = {text = "MIT"}
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering",
+]
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.20.0",
+    "zarr>=2.8.0",
+    "fsspec>=0.8.7",
+    "s3fs>=0.5.2",
+    "kerchunk>=0.0.7",
+    "h5py>=3.0.0",
+]
+
+[project.optional-dependencies]
+geoh5py = ["geoh5py"]
+viz = ["pyvista", "matplotlib", "pandas"]
+all = ["geoh5py", "pyvista", "matplotlib", "pandas"]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov",
+    "black",
+    "flake8",
+    "mypy",
+]
+
+[project.urls]
+Homepage = "https://github.com/RichardScottOZ/Kerchunk-geoh5"
+Documentation = "https://github.com/RichardScottOZ/Kerchunk-geoh5/blob/main/README.md"
+Repository = "https://github.com/RichardScottOZ/Kerchunk-geoh5"
+
+[tool.setuptools]
+packages = ["kerchunk_geoh5"]
+
+[tool.setuptools.package-data]
+kerchunk_geoh5 = ["py.typed"]
